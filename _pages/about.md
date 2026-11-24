@@ -24,8 +24,9 @@ I warmly welcome collaborations with researchers interested in **spatio-temporal
 For more information, please visit my academic profiles: [Google Scholar](https://scholar.google.com/citations?user=lS915b8AAAAJ&hl=zh-CN) · [DBLP](https://dblp.org/pid/25/5081-1.html).
 
 # 💥 News 
+- <span style="color:#FF8C00;">[Nov 2026]</span> Our paper **GRASP** on large-scale spatio-temporal forecasting has been accepted to **KDD 2027**.  
 - <span style="color:#FF8C00;">[May 2026]</span> Our paper **MiniTraffic** on fine-grained traffic prediction has been accepted to **ICML 2026**.  
-- <span style="color:#FF8C00;">[Jan 2026]</span> Our paper **ST-LEGO** on LLM-based spatio-temporal model design has been accepted to **WWWW 2026**.  
+- <span style="color:#FF8C00;">[Jan 2026]</span> Our paper **ST-LEGO** on LLM-based spatio-temporal model design has been accepted to **WWW 2026**.  
 - <span style="color:#FF8C00;">[May 2025]</span> Our paper on **fine-grained traffic inference** has been accepted to **KDD 2025**.  
 - <span style="color:#FF8C00;">[Feb 2025]</span> Our work on the **lane-level traffic prediction benchmark and baselines** has been accepted to **TKDE**.  
 - <span style="color:#FF8C00;">[Jul 2024]</span> Our paper **McgVAE** on lane-level traffic prediction has been accepted to **CIKM 2024**.  
@@ -34,6 +35,20 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 # 📑 Selected Publications {#selected-publications}
 
 <div class="pub-list">
+
+<p class="pub-year">2027</p>
+
+<div class="pub-item">
+  <div class="pub-badge-col">
+    <img src="/images/pub/GRASP.png" class="pub-thumb" alt="GRASP thumbnail">
+    <span class="pub-venue-abbr">KDD</span>
+  </div>
+  <div class="pub-body">
+    <div class="pub-title">LLM-Guided Semantic Graph Decomposition with Adaptive Operator Allocation for Large-Scale Spatio-Temporal Forecasting</div>
+    <div class="pub-authors"><strong>Shuhao Li</strong>, Weidong Yang, Wei Zhuo, Yue Cui, Fan Zhang, Siqiang Luo</div>
+    <div class="pub-venue-line"><em>ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2027</em><span class="ccf-badge ccf-a">CCF A</span></div>
+  </div>
+</div>
 
 <p class="pub-year">2026</p>
 
