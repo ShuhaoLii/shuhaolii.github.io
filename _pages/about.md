@@ -206,6 +206,16 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 
 </div>  
 
+# 🎤 Oral Presentations {#oral-presentations}
+
+<div class="talk-strip">
+  <a class="talk-card" href="/images/talks/WWW2026.jpg" target="_blank"><img src="/images/talks/WWW2026.jpg" alt="ST-LEGO presentation at WWW 2026" loading="lazy"><span class="talk-venue">WWW 2026 · Online (originally Dubai, UAE)</span><span class="talk-paper">ST-LEGO</span></a>
+  <a class="talk-card" href="/images/talks/KDD2025.jpg" target="_blank"><img src="/images/talks/KDD2025.jpg" alt="RoadDiff presentation at KDD 2025" loading="lazy"><span class="talk-venue">KDD 2025 · Toronto, Canada</span><span class="talk-paper">Fine-Grained Traffic Inference (RoadDiff)</span></a>
+  <a class="talk-card" href="/images/talks/CIKM2024.jpg" target="_blank"><img src="/images/talks/CIKM2024.jpg" alt="McgVAE presentation at CIKM 2024" loading="lazy"><span class="talk-venue">CIKM 2024 · Boise, USA</span><span class="talk-paper">McgVAE</span></a>
+  <a class="talk-card" href="/images/talks/ICDE2024.jpg" target="_blank"><img src="/images/talks/ICDE2024.jpg" alt="ST-ABC presentation at ICDE 2024" loading="lazy"><span class="talk-venue">ICDE 2024 · Utrecht, Netherlands</span><span class="talk-paper">ST-ABC</span></a>
+  <a class="talk-card" href="/images/talks/CIKM2023.jpg" target="_blank"><img src="/images/talks/CIKM2023.jpg" alt="ST-MoE presentation at CIKM 2023" loading="lazy"><span class="talk-venue">CIKM 2023 · Birmingham, UK</span><span class="talk-paper">ST-MoE</span></a>
+</div>
+
 # 📖 Academic Services {#academic-services}
 ### Conference PC Member  
 - **2026**: ICML, KDD, AAAI, SIGIR, ICLR, MM  

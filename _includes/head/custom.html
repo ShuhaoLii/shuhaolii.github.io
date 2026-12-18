@@ -242,6 +242,51 @@
     color: #333 !important;
   }
 
+  /* ===== Oral Presentations：一行照片卡片，左右滑动查看 ===== */
+  .talk-strip {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    margin: 0.6em 0 1.5em;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(128, 128, 128, 0.5) transparent;
+  }
+  .talk-strip::-webkit-scrollbar { height: 6px; }
+  .talk-strip::-webkit-scrollbar-thumb { background: rgba(128, 128, 128, 0.5); border-radius: 3px; }
+  .talk-card {
+    flex: 0 0 230px;
+    display: block;
+    border: 1px solid rgba(128, 128, 128, 0.25);
+    border-radius: 6px;
+    overflow: hidden;
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+  .talk-card:hover { box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15); }
+  .talk-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+  .talk-venue {
+    display: block;
+    padding: 7px 10px 0;
+    font-size: 0.78em;
+    font-weight: 600;
+    color: #222;
+  }
+  .talk-paper {
+    display: block;
+    padding: 1px 10px 8px;
+    font-size: 0.72em;
+    color: #666;
+  }
+  @media (max-width: 768px) {
+    .talk-card { flex-basis: 200px; }
+  }
+
   /* ===== 深色模式：只覆盖上面写死的深色文字和浅色边框，浅色模式不受影响 ===== */
   html[data-theme="dark"] .page__content h1,
   html[data-theme="dark"] .page__content h2,
@@ -268,6 +313,9 @@
     border-color: rgba(255, 255, 255, 0.45);
     color: #ffffff !important;
   }
+  html[data-theme="dark"] .talk-card { border-color: rgba(255, 255, 255, 0.15); }
+  html[data-theme="dark"] .talk-venue { color: #dddddd; }
+  html[data-theme="dark"] .talk-paper { color: #a8a8a8; }
   html[data-theme="dark"] .page__footer {
     background-color: var(--global-footer-bg-color) !important;
     border-top-color: rgba(255, 255, 255, 0.1) !important;
