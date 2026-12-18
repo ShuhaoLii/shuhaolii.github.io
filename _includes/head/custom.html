@@ -90,40 +90,45 @@
     display: block;
   }
 
-  /* ===== Research Interests 卡片 ===== */
-  .research-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-    margin: 0.6em 0 1.2em;
-  }
+  /* ===== Research Interests：单列列表，左侧图标 ===== */
+  .research-grid { margin: 0.5em 0 1.1em; }
   .research-card {
-    border: 1px solid rgba(128, 128, 128, 0.25);
-    border-radius: 8px;
-    padding: 12px 14px;
+    position: relative;
+    padding: 12px 0 10px 54px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.18);
   }
+  .research-card:last-child { border-bottom: none; }
   .research-card-title {
+    font-size: 15px;
     font-weight: 700;
-    font-size: 0.92em;
     color: #1a1a1a;
-    margin-bottom: 4px;
+    margin-bottom: 2px;
   }
   .research-card-title i {
-    width: 1.2em;
-    color: #555;
-    margin-right: 4px;
+    position: absolute;
+    left: 0;
+    top: 14px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #e8edf8;
+    color: #1E3A8A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
   }
   .research-card-desc {
-    font-size: 0.82em;
-    line-height: 1.5;
-    color: #555;
-    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 6px;
   }
   .paper-chip {
     display: inline-block;
-    padding: 1px 8px;
+    padding: 1px 9px;
     margin: 0 5px 5px 0;
-    font-size: 0.72em;
+    font-size: 12px;
     border: 1px solid #d0d0d0;
     border-radius: 10px;
     background: #fafafa;
@@ -132,8 +137,49 @@
     white-space: nowrap;
   }
   .paper-chip:hover { background: #f0f0f0; border-color: #999; }
+
+  /* ===== Academic Services：按会议/期刊汇总 ===== */
+  .service-panel {
+    border: 1px solid rgba(128, 128, 128, 0.25);
+    border-radius: 8px;
+    padding: 2px 16px;
+    margin: 0.6em 0 1.5em;
+  }
+  .service-row {
+    display: flex;
+    gap: 16px;
+    padding: 11px 0;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.15);
+  }
+  .service-row:last-child { border-bottom: none; }
+  .service-label {
+    flex: 0 0 172px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #1a1a1a;
+    padding-top: 3px;
+  }
+  .service-items {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .service-chip {
+    display: inline-block;
+    font-size: 13px;
+    line-height: 1.5;
+    padding: 2px 11px;
+    border-radius: 14px;
+    border: 1px solid #d6d6d6;
+    background: #fafafa;
+    color: #666;
+    white-space: nowrap;
+  }
+  .service-chip b { color: #1E3A8A; margin-right: 3px; }
   @media (max-width: 768px) {
-    .research-grid { grid-template-columns: 1fr; }
+    .service-row { flex-direction: column; gap: 6px; }
+    .service-label { flex: none; }
   }
 
   /* ===== News 滚动框：固定高度，超出部分在框内滚动 ===== */
@@ -361,9 +407,14 @@
     border-color: rgba(255, 255, 255, 0.45);
     color: #ffffff !important;
   }
-  html[data-theme="dark"] .research-card { border-color: rgba(255, 255, 255, 0.15); }
+  html[data-theme="dark"] .research-card { border-bottom-color: rgba(255, 255, 255, 0.1); }
   html[data-theme="dark"] .research-card-title { color: var(--global-text-color); }
-  html[data-theme="dark"] .research-card-title i { color: #bbbbbb; }
+  html[data-theme="dark"] .research-card-title i { background: rgba(120, 150, 230, 0.18); color: #9db4f0; }
+  html[data-theme="dark"] .service-panel { border-color: rgba(255, 255, 255, 0.15); }
+  html[data-theme="dark"] .service-row { border-bottom-color: rgba(255, 255, 255, 0.08); }
+  html[data-theme="dark"] .service-label { color: var(--global-text-color); }
+  html[data-theme="dark"] .service-chip { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.22); color: #b8b8b8; }
+  html[data-theme="dark"] .service-chip b { color: #9db4f0; }
   html[data-theme="dark"] .research-card-desc { color: #c4c4c4; }
   html[data-theme="dark"] .paper-chip {
     background: rgba(255, 255, 255, 0.06);

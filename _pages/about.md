@@ -236,19 +236,21 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 </div>
 
 # 📖 Academic Services {#academic-services}
-### Conference PC Member  
-- **2026**: ICML, KDD, AAAI, SIGIR, ICLR, MM  
-- **2025**: NeurIPS, KDD, WWW, ICML, ICLR  
-- **2024**: NeurIPS  
 
-### Invited Journal Reviewer  
-- **2026**: DKE, KBS, Neural Networks
-- **2025**: TKDE, TEENG  
-- **2024**: TKDE, Neural Networks, TCCN  
-
-### External Reviewer  
-- **2024**: ICDE, CIKM, DASFAA, ICASSP  
-- **2023**: ICDM  
+<div class="service-panel">
+  <div class="service-row">
+    <div class="service-label">Conference PC Member</div>
+    <div class="service-items"><span class="service-chip"><b>KDD</b> 2025–2027</span><span class="service-chip"><b>ICLR</b> 2025–2027</span><span class="service-chip"><b>ICML</b> 2025–2026</span><span class="service-chip"><b>NeurIPS</b> 2024–2025</span><span class="service-chip"><b>AAAI</b> 2026–2027</span><span class="service-chip"><b>WWW</b> 2025</span><span class="service-chip"><b>SIGIR</b> 2026</span><span class="service-chip"><b>MM</b> 2026</span></div>
+  </div>
+  <div class="service-row">
+    <div class="service-label">Journal Reviewer</div>
+    <div class="service-items"><span class="service-chip"><b>TKDE</b> 2024–2025</span><span class="service-chip"><b>Neural Networks</b> 2024, 2026</span><span class="service-chip"><b>IOTJ</b> 2026</span><span class="service-chip"><b>DKE</b> 2026</span><span class="service-chip"><b>KBS</b> 2026</span><span class="service-chip"><b>TEENG</b> 2025</span><span class="service-chip"><b>TCCN</b> 2024</span></div>
+  </div>
+  <div class="service-row">
+    <div class="service-label">External Reviewer</div>
+    <div class="service-items"><span class="service-chip"><b>ICDE</b> 2024</span><span class="service-chip"><b>CIKM</b> 2024</span><span class="service-chip"><b>DASFAA</b> 2024</span><span class="service-chip"><b>ICASSP</b> 2024</span><span class="service-chip"><b>ICDM</b> 2023</span></div>
+  </div>
+</div>
 
 # 🏆 Honors & Awards {#honors-awards}
 - CAST Youth Talent Support Project for Doctoral Students (2025)
