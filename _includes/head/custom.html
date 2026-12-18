@@ -136,56 +136,6 @@
     .research-grid { grid-template-columns: 1fr; }
   }
 
-  /* ===== Education 时间线 ===== */
-  .edu-timeline {
-    position: relative;
-    margin: 0.6em 0 1.5em;
-  }
-  .edu-timeline::before {
-    content: "";
-    position: absolute;
-    left: 26px;
-    top: 20px;
-    bottom: 20px;
-    width: 2px;
-    background: rgba(128, 128, 128, 0.3);
-  }
-  .edu-item {
-    position: relative;
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    padding: 8px 0;
-  }
-  .edu-logo {
-    flex: 0 0 54px;
-    width: 54px;
-    height: 54px;
-    border-radius: 50%;
-    background: #ffffff;
-    border: 1px solid rgba(128, 128, 128, 0.3);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    z-index: 1;
-  }
-  .edu-logo img {
-    max-width: 40px;
-    max-height: 40px;
-  }
-  .edu-body { flex: 1; min-width: 0; padding-top: 2px; }
-  .edu-head {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 0 12px;
-  }
-  .edu-school { font-weight: 700; font-size: 0.95em; color: #1a1a1a; }
-  .edu-time { font-size: 0.82em; color: #666; }
-  .edu-degree { font-size: 0.85em; color: #444; }
-  .edu-advisor { font-size: 0.8em; color: #666; }
-
   /* ===== News 滚动框：固定高度，超出部分在框内滚动 ===== */
   .news-box {
     max-height: 150px;
@@ -412,13 +362,9 @@
     color: #ffffff !important;
   }
   html[data-theme="dark"] .research-card { border-color: rgba(255, 255, 255, 0.15); }
-  html[data-theme="dark"] .research-card-title,
-  html[data-theme="dark"] .edu-school { color: var(--global-text-color); }
+  html[data-theme="dark"] .research-card-title { color: var(--global-text-color); }
   html[data-theme="dark"] .research-card-title i { color: #bbbbbb; }
-  html[data-theme="dark"] .research-card-desc,
-  html[data-theme="dark"] .edu-degree { color: #c4c4c4; }
-  html[data-theme="dark"] .edu-time,
-  html[data-theme="dark"] .edu-advisor { color: #a8a8a8; }
+  html[data-theme="dark"] .research-card-desc { color: #c4c4c4; }
   html[data-theme="dark"] .paper-chip {
     background: rgba(255, 255, 255, 0.06);
     border-color: rgba(255, 255, 255, 0.25);
@@ -428,7 +374,6 @@
     background: rgba(255, 255, 255, 0.14);
     border-color: rgba(255, 255, 255, 0.45);
   }
-  html[data-theme="dark"] .edu-timeline::before { background: rgba(255, 255, 255, 0.2); }
   html[data-theme="dark"] .talk-card { border-color: rgba(255, 255, 255, 0.15); }
   html[data-theme="dark"] .talk-venue { color: #dddddd; }
   html[data-theme="dark"] .talk-paper { color: #a8a8a8; }

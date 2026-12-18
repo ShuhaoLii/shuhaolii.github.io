@@ -17,6 +17,11 @@ My research focuses on **spatio-temporal data intelligence**, with an emphasis o
 
 <div class="research-grid">
   <div class="research-card">
+    <div class="research-card-title"><i class="fas fa-robot"></i> LLMs and agents for automated data science</div>
+    <div class="research-card-desc">Exploring how LLMs and agentic systems can assist data understanding, model design, workflow automation, and human-AI collaboration.</div>
+    <div class="research-card-papers"><a class="paper-chip" href="#pub-autobricks">AutoBricks · ICLR'27</a><a class="paper-chip" href="#pub-st-lego">ST-LEGO · WWW'26</a></div>
+  </div>
+  <div class="research-card">
     <div class="research-card-title"><i class="fas fa-database"></i> Spatio-temporal data mining and management</div>
     <div class="research-card-desc">Modeling and organizing heterogeneous graphs, sequences, regions, roads, lanes, and urban sensing data.</div>
     <div class="research-card-papers"><a class="paper-chip" href="#pub-grasp">GRASP · KDD'27</a><a class="paper-chip" href="#pub-st-moe">ST-MoE · CIKM'23</a></div>
@@ -30,11 +35,6 @@ My research focuses on **spatio-temporal data intelligence**, with an emphasis o
     <div class="research-card-title"><i class="fas fa-layer-group"></i> Pre-trained models for spatio-temporal data</div>
     <div class="research-card-desc">Designing efficient and transferable pre-training frameworks for cross-scale and cross-domain spatio-temporal prediction.</div>
     <div class="research-card-papers"><a class="paper-chip" href="#pub-minitraffic">MiniTraffic · ICML'26</a><a class="paper-chip" href="#pub-roi-demand">ROI-demand · ICDE'23</a></div>
-  </div>
-  <div class="research-card">
-    <div class="research-card-title"><i class="fas fa-robot"></i> LLMs and agents for automated data science</div>
-    <div class="research-card-desc">Exploring how LLMs and agentic systems can assist data understanding, model design, workflow automation, and human-AI collaboration.</div>
-    <div class="research-card-papers"><a class="paper-chip" href="#pub-autobricks">AutoBricks · ICLR'27</a><a class="paper-chip" href="#pub-st-lego">ST-LEGO · WWW'26</a></div>
   </div>
 </div>
 
@@ -233,35 +233,6 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   <a class="talk-card" href="/images/talks/CIKM2024.jpg" target="_blank"><img src="/images/talks/CIKM2024.jpg" alt="McgVAE presentation at CIKM 2024" loading="lazy"><span class="talk-venue">CIKM 2024 · Boise, USA</span><span class="talk-paper">McgVAE</span></a>
   <a class="talk-card" href="/images/talks/ICDE2024.jpg" target="_blank"><img src="/images/talks/ICDE2024.jpg" alt="ST-ABC presentation at ICDE 2024" loading="lazy"><span class="talk-venue">ICDE 2024 · Utrecht, Netherlands</span><span class="talk-paper">ST-ABC</span></a>
   <a class="talk-card" href="/images/talks/CIKM2023.jpg" target="_blank"><img src="/images/talks/CIKM2023.jpg" alt="ST-MoE presentation at CIKM 2023" loading="lazy"><span class="talk-venue">CIKM 2023 · Birmingham, UK</span><span class="talk-paper">ST-MoE</span></a>
-</div>
-
-# 🎓 Education {#education}
-
-<div class="edu-timeline">
-  <div class="edu-item">
-    <div class="edu-logo"><img src="/images/edu/fudan.png" alt="Fudan University logo"></div>
-    <div class="edu-body">
-      <div class="edu-head"><span class="edu-school">Fudan University</span><span class="edu-time">2023 – Present</span></div>
-      <div class="edu-degree">Ph.D. Candidate, School of Computer Science</div>
-      <div class="edu-advisor">Advisor: <a href="https://datascience.fudan.edu.cn/5a/cc/c13398a154316/page.htm">Prof. Weidong Yang</a></div>
-    </div>
-  </div>
-  <div class="edu-item">
-    <div class="edu-logo"><img src="/images/edu/ntu.png" alt="Nanyang Technological University logo"></div>
-    <div class="edu-body">
-      <div class="edu-head"><span class="edu-school">Nanyang Technological University</span><span class="edu-time">2025 – Present</span></div>
-      <div class="edu-degree">Joint Ph.D. Student</div>
-      <div class="edu-advisor">Advisor: <a href="https://siqiangluo.com/">Prof. Siqiang Luo</a></div>
-    </div>
-  </div>
-  <div class="edu-item">
-    <div class="edu-logo"><img src="/images/edu/gzu.png" alt="Guangzhou University logo"></div>
-    <div class="edu-body">
-      <div class="edu-head"><span class="edu-school">Guangzhou University</span><span class="edu-time">Jun 2023</span></div>
-      <div class="edu-degree">M.S.</div>
-      <div class="edu-advisor">Advisor: <a href="https://sites.google.com/view/xiaofang-zhou/home">Prof. Xiaofang Zhou</a></div>
-    </div>
-  </div>
 </div>
 
 # 📖 Academic Services {#academic-services}
