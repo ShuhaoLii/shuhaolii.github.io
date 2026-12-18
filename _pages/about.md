@@ -24,6 +24,9 @@ I warmly welcome collaborations with researchers interested in **spatio-temporal
 For more information, please visit my academic profiles: [Google Scholar](https://scholar.google.com/citations?user=lS915b8AAAAJ&hl=zh-CN) · [DBLP](https://dblp.org/pid/25/5081-1.html).
 
 # 💥 News 
+
+<div class="news-box" markdown="1">
+
 - <span style="color:#FF8C00;">[Dec 2026]</span> Our paper **AutoBricks** on LLM-driven automated model building for spatio-temporal forecasting has been accepted to **ICLR 2027**.  
 - <span style="color:#FF8C00;">[Nov 2026]</span> Our paper **GRASP** on large-scale spatio-temporal forecasting has been accepted to **KDD 2027**.  
 - <span style="color:#FF8C00;">[May 2026]</span> Our paper **MiniTraffic** on fine-grained traffic prediction has been accepted to **ICML 2026**.  
@@ -32,6 +35,8 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 - <span style="color:#FF8C00;">[Feb 2025]</span> Our work on the **lane-level traffic prediction benchmark and baselines** has been accepted to **TKDE**.  
 - <span style="color:#FF8C00;">[Jul 2024]</span> Our paper **McgVAE** on lane-level traffic prediction has been accepted to **CIKM 2024**.  
 - <span style="color:#FF8C00;">[Mar 2024]</span> Our paper **ST-ABC** on lane-level traffic prediction has been accepted to **ICDE 2024**.  
+
+</div>
 
 # 📑 Selected Publications {#selected-publications}
 
