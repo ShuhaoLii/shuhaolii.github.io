@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a Ph.D. candidate at the [**School of Computer Science, Fudan University**](https://cs.fudan.edu.cn/24248/list.htm) (2023–present), under the supervision of [**Prof. Weidong Yang**](https://datascience.fudan.edu.cn/5a/cc/c13398a154316/page.htm). I am also a joint Ph.D. student at [**Nanyang Technological University**](https://www.ntu.edu.sg/) (2025–present), advised by [**Prof. Siqiang Luo**](https://siqiangluo.com/). Prior to this, I received my M.S. degree from Guangzhou University in June 2023, advised by [**Prof. Xiaofang Zhou**](https://sites.google.com/view/xiaofang-zhou/home).
+I am currently a Ph.D. candidate at the [**College of Computer Science and Artificial Intelligence, Fudan University**](https://cs.fudan.edu.cn/24248/list.htm) (2023–present), under the supervision of [**Prof. Weidong Yang**](https://datascience.fudan.edu.cn/5a/cc/c13398a154316/page.htm). I am also a joint Ph.D. student at [**Nanyang Technological University**](https://www.ntu.edu.sg/) (2025–present), advised by [**Prof. Siqiang Luo**](https://siqiangluo.com/). Prior to this, I received my M.S. degree from Guangzhou University in June 2023, advised by [**Prof. Xiaofang Zhou**](https://sites.google.com/view/xiaofang-zhou/home).
 
 
 # Research Interests {#research-interests}
