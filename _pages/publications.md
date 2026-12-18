@@ -53,6 +53,42 @@ Full list of my publications, newest first. They are also listed on [Google Scho
   </div>
 </div>
 
+<div class="pubf-item" data-first="0">
+  <span class="pubf-tag journal">TOSEM</span>
+  <div class="pubf-body">
+    <div class="pubf-title">LogReasoner: Empowering LLMs with Expert-Like Coarse-to-Fine Reasoning for Automated Log Analysis</div>
+    <div class="pubf-authors">Lipeng Ma, Yixuan Li, Weidong Yang, Mingjie Zhou, Xinyi Liu, Ben Fei, <strong>Shuhao Li</strong>, Xiaoyan Sun, Sihang Jiang, Yanghua Xiao</div>
+    <div class="pubf-meta"><em>ACM Transactions on Software Engineering and Methodology (TOSEM), 2026</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge sci-q1">SCI Q1</span><span class="pubf-links"><a href="https://doi.org/10.1145/3801747" target="_blank">PDF</a></span></div>
+  </div>
+</div>
+
+<div class="pubf-item" data-first="0">
+  <span class="pubf-tag journal">TOSEM</span>
+  <div class="pubf-body">
+    <div class="pubf-title">PseudoBridge: Pseudo Code as the Bridge for Better Semantic and Logic Alignment in Code Retrieval</div>
+    <div class="pubf-authors">Yixuan Li, Xinyi Liu, Weidong Yang, Ben Fei, <strong>Shuhao Li</strong>, Mingjie Zhou, Lipeng Ma</div>
+    <div class="pubf-meta"><em>ACM Transactions on Software Engineering and Methodology (TOSEM), 2026</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge sci-q1">SCI Q1</span><span class="pubf-links"><a href="https://doi.org/10.1145/3821535" target="_blank">PDF</a></span></div>
+  </div>
+</div>
+
+<div class="pubf-item" data-first="0">
+  <span class="pubf-tag journal">TOSEM</span>
+  <div class="pubf-body">
+    <div class="pubf-title">AdaptiveLog: An Adaptive Log Analysis Framework with the Collaboration of Large and Small Language Model</div>
+    <div class="pubf-authors">Lipeng Ma, Weidong Yang, Yixuan Li, Ben Fei, Mingjie Zhou, <strong>Shuhao Li</strong>, Sihang Jiang, Bo Xu, Yanghua Xiao</div>
+    <div class="pubf-meta"><em>ACM Transactions on Software Engineering and Methodology (TOSEM), 2026</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge sci-q1">SCI Q1</span><span class="pubf-links"><a href="https://doi.org/10.1145/3749840" target="_blank">PDF</a></span></div>
+  </div>
+</div>
+
+<div class="pubf-item" data-first="0">
+  <span class="pubf-tag journal">TSC</span>
+  <div class="pubf-body">
+    <div class="pubf-title">LogInstruct: Knowledge-Driven Instruction Synthesis for Enhancing LLM-Based Log Analysis</div>
+    <div class="pubf-authors">Lipeng Ma, Yixuan Li, Weidong Yang, Mingjie Zhou, Mingyu Zhao, Ben Fei, <strong>Shuhao Li</strong>, Sihang Jiang, Yanghua Xiao</div>
+    <div class="pubf-meta"><em>IEEE Transactions on Services Computing (TSC), 2026</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge sci-q1">SCI Q1</span><span class="pubf-links"><a href="https://doi.org/10.1109/TSC.2026.3656204" target="_blank">PDF</a></span></div>
+  </div>
+</div>
+
 <p class="pub-year">2025</p>
 
 <div class="pubf-item" data-first="1">
@@ -70,6 +106,33 @@ Full list of my publications, newest first. They are also listed on [Google Scho
     <div class="pubf-title">Unifying Lane-Level Traffic Prediction From a Graph Structural Perspective: Benchmark and Baseline</div>
     <div class="pubf-authors"><strong>Shuhao Li</strong>, Yue Cui, Jingyi Xu, Libin Li, Lingkai Meng, Weidong Yang, Fan Zhang, Xiaofang Zhou</div>
     <div class="pubf-meta"><em>IEEE Transactions on Knowledge and Data Engineering (TKDE), 37(9): 5699–5718, 2025</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge sci-q1">SCI Q1</span><span class="pubf-links"><a href="https://ieeexplore.ieee.org/abstract/document/11039090/" target="_blank">PDF</a><a href="https://github.com/ShuhaoLii/LaneLevel-Traffic-Benchmark" target="_blank">Code</a><a href="https://mp.weixin.qq.com/s/5j2wy0n0YbDL2nUaQubm0A" target="_blank">Blog</a></span></div>
+  </div>
+</div>
+
+<div class="pubf-item" data-first="0">
+  <span class="pubf-tag journal">TSE</span>
+  <div class="pubf-body">
+    <div class="pubf-title">LUK: Empowering Log Understanding With Expert Knowledge From Large Language Models</div>
+    <div class="pubf-authors">Lipeng Ma, Weidong Yang, Sihang Jiang, Ben Fei, Mingjie Zhou, <strong>Shuhao Li</strong>, Mingyu Zhao, Bo Xu, Yanghua Xiao</div>
+    <div class="pubf-meta"><em>IEEE Transactions on Software Engineering (TSE), 2025</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge sci-q1">SCI Q1</span><span class="pubf-links"><a href="https://doi.org/10.1109/TSE.2025.3594046" target="_blank">PDF</a></span></div>
+  </div>
+</div>
+
+<div class="pubf-item" data-first="0">
+  <span class="pubf-tag">ICCV</span>
+  <div class="pubf-body">
+    <div class="pubf-title">MGSR: 2D/3D Mutual-boosted Gaussian Splatting for High-fidelity Surface Reconstruction Under Various Light Conditions</div>
+    <div class="pubf-authors">Qingyuan Zhou, Yuehu Gong, Weidong Yang, Jiaze Li, Yeqi Luo, Baixin Xu, <strong>Shuhao Li</strong>, Ben Fei, Ying He</div>
+    <div class="pubf-meta"><em>IEEE/CVF International Conference on Computer Vision (ICCV), 2025</em><span class="ccf-badge ccf-a">CCF A</span><span class="pubf-links"><a href="https://doi.org/10.1109/ICCV51701.2025.02534" target="_blank">PDF</a></span></div>
+  </div>
+</div>
+
+<div class="pubf-item" data-first="0">
+  <span class="pubf-tag">CVPR</span>
+  <div class="pubf-body">
+    <div class="pubf-title">IceDiff: High Resolution and High-Quality Arctic Sea Ice Forecasting with Generative Diffusion Prior</div>
+    <div class="pubf-authors">Jingyi Xu, Siwei Tu, Weidong Yang, Ben Fei, <strong>Shuhao Li</strong>, Keyi Liu, Yeqi Luo, Lipeng Ma, Lei Bai</div>
+    <div class="pubf-meta"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025</em><span class="ccf-badge ccf-a">CCF A</span><span class="pubf-links"><a href="https://doi.org/10.1109/CVPR52734.2025.00988" target="_blank">PDF</a></span></div>
   </div>
 </div>
 
