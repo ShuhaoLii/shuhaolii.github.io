@@ -241,6 +241,37 @@
     border-color: #999;
     color: #333 !important;
   }
+
+  /* ===== 深色模式：只覆盖上面写死的深色文字和浅色边框，浅色模式不受影响 ===== */
+  html[data-theme="dark"] .page__content h1,
+  html[data-theme="dark"] .page__content h2,
+  html[data-theme="dark"] .pub-title,
+  html[data-theme="dark"] .pub-title a {
+    color: var(--global-text-color);
+  }
+  html[data-theme="dark"] .page__content h3 { color: #cfcfcf; }
+  html[data-theme="dark"] .pub-year {
+    color: #dddddd;
+    border-bottom-color: rgba(255, 255, 255, 0.18);
+  }
+  html[data-theme="dark"] .pub-item { border-bottom-color: rgba(255, 255, 255, 0.08); }
+  html[data-theme="dark"] .pub-thumb { border-color: rgba(255, 255, 255, 0.15); }
+  html[data-theme="dark"] .pub-authors { color: #c4c4c4; }
+  html[data-theme="dark"] .pub-venue-line { color: #a8a8a8; }
+  html[data-theme="dark"] .pub-btn {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.25);
+    color: #dddddd !important;
+  }
+  html[data-theme="dark"] .pub-btn:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.45);
+    color: #ffffff !important;
+  }
+  html[data-theme="dark"] .page__footer {
+    background-color: var(--global-footer-bg-color) !important;
+    border-top-color: rgba(255, 255, 255, 0.1) !important;
+  }
 </style>
 
 <!-- end custom head snippets -->
