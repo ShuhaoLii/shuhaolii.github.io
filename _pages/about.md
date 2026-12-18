@@ -17,22 +17,22 @@ My research focuses on **spatio-temporal data intelligence**, with an emphasis o
 
 <div class="research-grid">
   <div class="research-card">
-    <div class="research-card-title"><i class="fas fa-robot"></i> LLMs and agents for automated data science</div>
+    <div class="research-card-title"><span class="ri-icon ri-llm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.7 4.6a2 2 0 0 0 1.2 1.2l4.6 1.7-4.6 1.7a2 2 0 0 0-1.2 1.2L12 18.5l-1.7-4.6a2 2 0 0 0-1.2-1.2L4.5 11l4.6-1.7a2 2 0 0 0 1.2-1.2z"/><path d="M19 2.5v3.5M17.25 4.25h3.5"/><path d="M5 17.5v3M3.5 19h3"/></svg></span> LLMs and agents for automated data science</div>
     <div class="research-card-desc">Exploring how LLMs and agentic systems can assist data understanding, model design, workflow automation, and human-AI collaboration.</div>
     <div class="research-card-papers"><a class="paper-chip" href="#pub-autobricks">AutoBricks · ICLR'27</a><a class="paper-chip" href="#pub-st-lego">ST-LEGO · WWW'26</a></div>
   </div>
   <div class="research-card">
-    <div class="research-card-title"><i class="fas fa-database"></i> Spatio-temporal data mining and management</div>
+    <div class="research-card-title"><span class="ri-icon ri-graph"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.3"/><circle cx="5" cy="5.5" r="1.9"/><circle cx="19" cy="5" r="1.9"/><circle cx="5.5" cy="18.5" r="1.9"/><circle cx="18.5" cy="18.5" r="1.9"/><path d="M6.4 6.8l4 3.6M17.6 6.4l-4 4M6.9 17.1l3.5-3.5M17.1 17.1l-3.4-3.4"/></svg></span> Spatio-temporal data mining and management</div>
     <div class="research-card-desc">Modeling and organizing heterogeneous graphs, sequences, regions, roads, lanes, and urban sensing data.</div>
     <div class="research-card-papers"><a class="paper-chip" href="#pub-grasp">GRASP · KDD'27</a><a class="paper-chip" href="#pub-st-moe">ST-MoE · CIKM'23</a></div>
   </div>
   <div class="research-card">
-    <div class="research-card-title"><i class="fas fa-road"></i> Intelligent transportation and urban computing</div>
+    <div class="research-card-title"><span class="ri-icon ri-traffic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19h8a3.5 3.5 0 0 0 0-7h-9a3.5 3.5 0 0 1 0-7h8"/></svg></span> Intelligent transportation and urban computing</div>
     <div class="research-card-desc">Developing fine-grained forecasting and inference methods for regional, road-level, and lane-level traffic systems.</div>
     <div class="research-card-papers"><a class="paper-chip" href="#pub-roaddiff">RoadDiff · KDD'25</a><a class="paper-chip" href="#pub-benchmark">Lane-level Benchmark · TKDE'25</a><a class="paper-chip" href="#pub-mcgvae">McgVAE · CIKM'24</a><a class="paper-chip" href="#pub-st-abc">ST-ABC · ICDE'24</a></div>
   </div>
   <div class="research-card">
-    <div class="research-card-title"><i class="fas fa-layer-group"></i> Pre-trained models for spatio-temporal data</div>
+    <div class="research-card-title"><span class="ri-icon ri-pretrain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l8.5 4.5L12 12.5 3.5 8z"/><path d="M3.5 12l8.5 4.5 8.5-4.5"/><path d="M3.5 16l8.5 4.5 8.5-4.5"/></svg></span> Pre-trained models for spatio-temporal data</div>
     <div class="research-card-desc">Designing efficient and transferable pre-training frameworks for cross-scale and cross-domain spatio-temporal prediction.</div>
     <div class="research-card-papers"><a class="paper-chip" href="#pub-minitraffic">MiniTraffic · ICML'26</a><a class="paper-chip" href="#pub-roi-demand">ROI-demand · ICDE'23</a></div>
   </div>
