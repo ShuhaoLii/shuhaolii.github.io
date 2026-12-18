@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "👋 About Me"
+seo_title: "Shuhao Li (李舒豪)"
 author_profile: true
 redirect_from: 
   - /about/
@@ -12,12 +13,30 @@ I am currently a Ph.D. candidate at the [**School of Computer Science, Fudan Uni
 
 # 🔍 Research Interests
 
-My research focuses on **spatio-temporal data intelligence**, with an emphasis on **spatio-temporal data management**, **time-series modeling**, **intelligent transportation**, and **automated data science**. I am interested in building scalable and generalizable methods that transform heterogeneous spatio-temporal data into reliable prediction, analysis, and decision-support systems. My current work covers
+My research focuses on **spatio-temporal data intelligence**, with an emphasis on **spatio-temporal data management**, **time-series modeling**, **intelligent transportation**, and **automated data science**. I am interested in building scalable and generalizable methods that transform heterogeneous spatio-temporal data into reliable prediction, analysis, and decision-support systems. My current work covers:
 
-* **Spatio-temporal data mining and management**: Modeling and organizing heterogeneous graphs, sequences, regions, roads, lanes, and urban sensing data.
-* **Intelligent transportation and urban computing**: Developing fine-grained forecasting and inference methods for regional, road-level, and lane-level traffic systems.
-* **Pre-trained models for spatio-temporal data**: Designing efficient and transferable pre-training frameworks for cross-scale and cross-domain spatio-temporal prediction.
-* **LLMs and agents for automated data science**: Exploring how LLMs and agentic systems can assist data understanding, model design, workflow automation, and human-AI collaboration.
+<div class="research-grid">
+  <div class="research-card">
+    <div class="research-card-title"><i class="fas fa-database"></i> Spatio-temporal data mining and management</div>
+    <div class="research-card-desc">Modeling and organizing heterogeneous graphs, sequences, regions, roads, lanes, and urban sensing data.</div>
+    <div class="research-card-papers"><a class="paper-chip" href="#pub-grasp">GRASP · KDD'27</a><a class="paper-chip" href="#pub-st-moe">ST-MoE · CIKM'23</a></div>
+  </div>
+  <div class="research-card">
+    <div class="research-card-title"><i class="fas fa-road"></i> Intelligent transportation and urban computing</div>
+    <div class="research-card-desc">Developing fine-grained forecasting and inference methods for regional, road-level, and lane-level traffic systems.</div>
+    <div class="research-card-papers"><a class="paper-chip" href="#pub-roaddiff">RoadDiff · KDD'25</a><a class="paper-chip" href="#pub-benchmark">Lane-level Benchmark · TKDE'25</a><a class="paper-chip" href="#pub-mcgvae">McgVAE · CIKM'24</a><a class="paper-chip" href="#pub-st-abc">ST-ABC · ICDE'24</a></div>
+  </div>
+  <div class="research-card">
+    <div class="research-card-title"><i class="fas fa-layer-group"></i> Pre-trained models for spatio-temporal data</div>
+    <div class="research-card-desc">Designing efficient and transferable pre-training frameworks for cross-scale and cross-domain spatio-temporal prediction.</div>
+    <div class="research-card-papers"><a class="paper-chip" href="#pub-minitraffic">MiniTraffic · ICML'26</a><a class="paper-chip" href="#pub-roi-demand">ROI-demand · ICDE'23</a></div>
+  </div>
+  <div class="research-card">
+    <div class="research-card-title"><i class="fas fa-robot"></i> LLMs and agents for automated data science</div>
+    <div class="research-card-desc">Exploring how LLMs and agentic systems can assist data understanding, model design, workflow automation, and human-AI collaboration.</div>
+    <div class="research-card-papers"><a class="paper-chip" href="#pub-autobricks">AutoBricks · ICLR'27</a><a class="paper-chip" href="#pub-st-lego">ST-LEGO · WWW'26</a></div>
+  </div>
+</div>
 
 I warmly welcome collaborations with researchers interested in **spatio-temporal data mining, intelligent transportation, time-series modeling, and large models**.
 
@@ -44,7 +63,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 
 <p class="pub-year">2027</p>
 
-<div class="pub-item">
+<div class="pub-item" id="pub-autobricks">
   <div class="pub-badge-col">
     <img src="/images/pub/AutoBricks.png" class="pub-thumb" alt="AutoBricks thumbnail">
     <span class="pub-venue-abbr">ICLR</span>
@@ -56,7 +75,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" id="pub-grasp">
   <div class="pub-badge-col">
     <img src="/images/pub/GRASP.png" class="pub-thumb" alt="GRASP thumbnail">
     <span class="pub-venue-abbr">KDD</span>
@@ -70,7 +89,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 
 <p class="pub-year">2026</p>
 
-<div class="pub-item">
+<div class="pub-item" id="pub-minitraffic">
   <div class="pub-badge-col">
     <img src="/images/pub/MiniTraffic.png" class="pub-thumb" alt="MiniTraffic thumbnail">
     <span class="pub-venue-abbr">ICML</span>
@@ -86,7 +105,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" id="pub-st-lego">
   <div class="pub-badge-col">
     <img src="/images/pub/ST-LEGO.png" class="pub-thumb" alt="ST-LEGO thumbnail">
     <span class="pub-venue-abbr">WWW</span>
@@ -104,7 +123,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 
 <p class="pub-year">2025</p>
 
-<div class="pub-item">
+<div class="pub-item" id="pub-roaddiff">
   <div class="pub-badge-col">
     <img src="/images/pub/RoadDiff.png" class="pub-thumb" alt="RoadDiff thumbnail">
     <span class="pub-venue-abbr">KDD</span>
@@ -120,7 +139,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" id="pub-benchmark">
   <div class="pub-badge-col">
     <img src="/images/pub/Benchmark.png" class="pub-thumb" alt="Benchmark thumbnail">
     <span class="pub-venue-abbr journal">TKDE</span>
@@ -139,7 +158,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 
 <p class="pub-year">2024</p>
 
-<div class="pub-item">
+<div class="pub-item" id="pub-mcgvae">
   <div class="pub-badge-col">
     <img src="/images/pub/McgVAE.png" class="pub-thumb" alt="McgVAE thumbnail">
     <span class="pub-venue-abbr">CIKM</span>
@@ -155,7 +174,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" id="pub-st-abc">
   <div class="pub-badge-col">
     <img src="/images/pub/ST-ABC.png" class="pub-thumb" alt="ST-ABC thumbnail">
     <span class="pub-venue-abbr">ICDE</span>
@@ -173,7 +192,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 
 <p class="pub-year">2023</p>
 
-<div class="pub-item">
+<div class="pub-item" id="pub-st-moe">
   <div class="pub-badge-col">
     <img src="/images/pub/ST-MoE.png" class="pub-thumb" alt="ST-MoE thumbnail">
     <span class="pub-venue-abbr">CIKM</span>
@@ -189,7 +208,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" id="pub-roi-demand">
   <div class="pub-badge-col">
     <img src="/images/pub/ICDE-2023.png" class="pub-thumb" alt="ICDE-2023 thumbnail">
     <span class="pub-venue-abbr">ICDE</span>
@@ -216,6 +235,35 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   <a class="talk-card" href="/images/talks/CIKM2023.jpg" target="_blank"><img src="/images/talks/CIKM2023.jpg" alt="ST-MoE presentation at CIKM 2023" loading="lazy"><span class="talk-venue">CIKM 2023 · Birmingham, UK</span><span class="talk-paper">ST-MoE</span></a>
 </div>
 
+# 🎓 Education {#education}
+
+<div class="edu-timeline">
+  <div class="edu-item">
+    <div class="edu-logo"><img src="/images/edu/fudan.png" alt="Fudan University logo"></div>
+    <div class="edu-body">
+      <div class="edu-head"><span class="edu-school">Fudan University</span><span class="edu-time">2023 – Present</span></div>
+      <div class="edu-degree">Ph.D. Candidate, School of Computer Science</div>
+      <div class="edu-advisor">Advisor: <a href="https://datascience.fudan.edu.cn/5a/cc/c13398a154316/page.htm">Prof. Weidong Yang</a></div>
+    </div>
+  </div>
+  <div class="edu-item">
+    <div class="edu-logo"><img src="/images/edu/ntu.png" alt="Nanyang Technological University logo"></div>
+    <div class="edu-body">
+      <div class="edu-head"><span class="edu-school">Nanyang Technological University</span><span class="edu-time">2025 – Present</span></div>
+      <div class="edu-degree">Joint Ph.D. Student</div>
+      <div class="edu-advisor">Advisor: <a href="https://siqiangluo.com/">Prof. Siqiang Luo</a></div>
+    </div>
+  </div>
+  <div class="edu-item">
+    <div class="edu-logo"><img src="/images/edu/gzu.png" alt="Guangzhou University logo"></div>
+    <div class="edu-body">
+      <div class="edu-head"><span class="edu-school">Guangzhou University</span><span class="edu-time">Jun 2023</span></div>
+      <div class="edu-degree">M.S.</div>
+      <div class="edu-advisor">Advisor: <a href="https://sites.google.com/view/xiaofang-zhou/home">Prof. Xiaofang Zhou</a></div>
+    </div>
+  </div>
+</div>
+
 # 📖 Academic Services {#academic-services}
 ### Conference PC Member  
 - **2026**: ICML, KDD, AAAI, SIGIR, ICLR, MM  
@@ -236,12 +284,4 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 - Fudan–Tencent Scholarship (2025)  
 - Fudan–Huawei Scholarship (2024)  
 - First-Class Academic Scholarship, Fudan University (2023)  
-- GZU–Jinhang Technology Scholarship (2022)  
-
-# 👀 Visitors {#visitors}
-
-<div class="visitors-widget">
-  <div class="visitors-inner">
-<script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=xjAOLx1Ak6eoqZscKSOycCVvSoLN8fImxgk0_BObTCU&cl=ffffff&w=a"></script>
-  </div>
-</div>
+- GZU–Jinhang Technology Scholarship (2022)

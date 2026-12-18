@@ -1,6 +1,12 @@
 {% include base_path %}
 
-<div class="page__footer-copyright">
-  &copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}, {{ site.data.ui-text[site.locale].powered_by | default: "Powered by" }} <a href="http://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.<br />
-  Site last updated {{ "now" | date: '%Y-%m-%d' }}
+<div class="site-footer-row">
+  <div class="page__footer-copyright">
+    &copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }} · Last updated {{ "now" | date: '%Y-%m-%d' }}
+  </div>
+  {% if page.url == "/" %}
+  <div class="footer-visitors">
+    <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=xjAOLx1Ak6eoqZscKSOycCVvSoLN8fImxgk0_BObTCU&cl=ffffff&w=a"></script>
+  </div>
+  {% endif %}
 </div>
