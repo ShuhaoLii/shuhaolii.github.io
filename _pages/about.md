@@ -24,6 +24,7 @@ I warmly welcome collaborations with researchers interested in **spatio-temporal
 For more information, please visit my academic profiles: [Google Scholar](https://scholar.google.com/citations?user=lS915b8AAAAJ&hl=zh-CN) · [DBLP](https://dblp.org/pid/25/5081-1.html).
 
 # 💥 News 
+- <span style="color:#FF8C00;">[Dec 2026]</span> Our paper **AutoBricks** on LLM-driven automated model building for spatio-temporal forecasting has been accepted to **ICLR 2027**.  
 - <span style="color:#FF8C00;">[Nov 2026]</span> Our paper **GRASP** on large-scale spatio-temporal forecasting has been accepted to **KDD 2027**.  
 - <span style="color:#FF8C00;">[May 2026]</span> Our paper **MiniTraffic** on fine-grained traffic prediction has been accepted to **ICML 2026**.  
 - <span style="color:#FF8C00;">[Jan 2026]</span> Our paper **ST-LEGO** on LLM-based spatio-temporal model design has been accepted to **WWW 2026**.  
@@ -37,6 +38,18 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 <div class="pub-list">
 
 <p class="pub-year">2027</p>
+
+<div class="pub-item">
+  <div class="pub-badge-col">
+    <img src="/images/pub/AutoBricks.png" class="pub-thumb" alt="AutoBricks thumbnail">
+    <span class="pub-venue-abbr">ICLR</span>
+  </div>
+  <div class="pub-body">
+    <div class="pub-title">AutoBricks: LLM-Driven Automated Brick Building for Spatio-Temporal Forecasting</div>
+    <div class="pub-authors"><strong>Shuhao Li</strong>, Weidong Yang, Yue Cui, Lipeng Ma, Yingbo Zhou, Siqiang Luo</div>
+    <div class="pub-venue-line"><em>International Conference on Learning Representations (ICLR), 2027</em><span class="ccf-badge ccf-a">CCF A</span></div>
+  </div>
+</div>
 
 <div class="pub-item">
   <div class="pub-badge-col">
