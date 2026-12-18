@@ -10,6 +10,8 @@
 main:
   - title: "Selected Publications"
     url: "/#selected-publications"
+  - title: "All Publications"
+    url: "/publications/"
   - title: "Oral Presentations"
     url: "/#oral-presentations"
   - title: "Academic Services"

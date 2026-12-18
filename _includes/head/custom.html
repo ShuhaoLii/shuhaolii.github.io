@@ -421,6 +421,75 @@
     .talk-card { flex-basis: 200px; }
   }
 
+  /* ===== 首页 Selected Publications 底部：查看全部论文 ===== */
+  .pub-viewall {
+    text-align: right;
+    margin: 2px 0 0;
+    padding-top: 10px;
+    border-top: 1px solid rgba(128, 128, 128, 0.18);
+  }
+  .pub-viewall a {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--accent) !important;
+    text-decoration: none !important;
+  }
+  .pub-viewall a:hover { text-decoration: underline !important; }
+
+  /* ===== 全部论文页（/publications/）：筛选按钮 + 纯文字紧凑列表 ===== */
+  .pub-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0.4em 0;
+  }
+  .pub-filter-btn {
+    font-size: 13px;
+    line-height: 1.5;
+    padding: 3px 13px;
+    border-radius: 14px;
+    border: 1px solid #d0d0d0;
+    background: #fafafa;
+    color: #555;
+    cursor: pointer;
+  }
+  .pub-filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .pub-filter-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .pub-full .pub-year { margin: 1.4em 0 0.3em; }
+  .pubf-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 7px 0;
+  }
+  .pubf-tag {
+    flex: 0 0 58px;
+    margin-top: 2px;
+    padding: 1px 0;
+    text-align: center;
+    white-space: nowrap;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #fff;
+    background: #0E419C;
+    border-radius: 3px;
+  }
+  .pubf-tag.journal { background: #2a9d5c; }
+  .pubf-body { flex: 1; min-width: 0; }
+  .pubf-title { font-size: 14px; font-weight: 600; line-height: 1.45; color: #1a1a1a; }
+  .pubf-authors { font-size: 13px; line-height: 1.45; color: #555; margin-top: 2px; }
+  .pubf-meta { font-size: 13px; line-height: 1.45; color: #666; margin-top: 2px; }
+  .pubf-links { margin-left: 8px; white-space: nowrap; }
+  .pubf-links a {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--accent) !important;
+    text-decoration: none !important;
+  }
+  .pubf-links a + a::before { content: "·"; margin: 0 6px; color: #999; font-weight: 400; }
+  .pubf-links a:hover { text-decoration: underline !important; }
+
   /* ===== 深色模式：只覆盖上面写死的深色文字和浅色边框，浅色模式不受影响 ===== */
   html[data-theme="dark"] .page__content h1,
   html[data-theme="dark"] .page__content h2,
@@ -465,6 +534,11 @@
   html[data-theme="dark"] .talk-card { border-color: rgba(255, 255, 255, 0.15); }
   html[data-theme="dark"] .talk-venue { color: #dddddd; }
   html[data-theme="dark"] .talk-paper { color: #a8a8a8; }
+  html[data-theme="dark"] .pub-filter-btn { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.25); color: #dddddd; }
+  html[data-theme="dark"] .pub-filter-btn.active { background: var(--accent); border-color: var(--accent); color: #1b1f27; }
+  html[data-theme="dark"] .pubf-title { color: var(--global-text-color); }
+  html[data-theme="dark"] .pubf-authors { color: #c4c4c4; }
+  html[data-theme="dark"] .pubf-meta { color: #a8a8a8; }
   html[data-theme="dark"] .page__content a { text-decoration-color: rgba(138, 170, 234, 0.45); }
   html[data-theme="dark"] .page__footer-copyright { color: #9a9a9a; }
   html[data-theme="dark"] .page__footer {

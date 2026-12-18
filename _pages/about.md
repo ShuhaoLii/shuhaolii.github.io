@@ -225,6 +225,8 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 
 </div>  
 
+<div class="pub-viewall"><a href="/publications/">View all publications →</a></div>
+
 # Oral Presentations {#oral-presentations}
 
 <div class="talk-strip">
