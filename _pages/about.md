@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "👋 About Me"
+title: "About Me"
 seo_title: "Shuhao Li (李舒豪)"
 author_profile: true
 redirect_from: 
@@ -11,7 +11,7 @@ redirect_from:
 I am currently a Ph.D. candidate at the [**School of Computer Science, Fudan University**](https://cs.fudan.edu.cn/24248/list.htm) (2023–present), under the supervision of [**Prof. Weidong Yang**](https://datascience.fudan.edu.cn/5a/cc/c13398a154316/page.htm). I am also a joint Ph.D. student at [**Nanyang Technological University**](https://www.ntu.edu.sg/) (2025–present), advised by [**Prof. Siqiang Luo**](https://siqiangluo.com/). Prior to this, I received my M.S. degree from Guangzhou University in June 2023, advised by [**Prof. Xiaofang Zhou**](https://sites.google.com/view/xiaofang-zhou/home).
 
 
-# 🔍 Research Interests
+# Research Interests {#research-interests}
 
 My research focuses on **spatio-temporal data intelligence**, with an emphasis on **spatio-temporal data management**, **time-series modeling**, **intelligent transportation**, and **automated data science**. I am interested in building scalable and generalizable methods that transform heterogeneous spatio-temporal data into reliable prediction, analysis, and decision-support systems. My current work covers:
 
@@ -42,22 +42,22 @@ I warmly welcome collaborations with researchers interested in **spatio-temporal
 
 For more information, please visit my academic profiles: [Google Scholar](https://scholar.google.com/citations?user=lS915b8AAAAJ&hl=zh-CN) · [DBLP](https://dblp.org/pid/25/5081-1.html).
 
-# 💥 News 
+# News {#news}
 
 <div class="news-box" markdown="1">
 
-- <span style="color:#FF8C00;">[Dec 2026]</span> Our paper **AutoBricks** on LLM-driven automated model building for spatio-temporal forecasting has been accepted to **ICLR 2027**.  
-- <span style="color:#FF8C00;">[Nov 2026]</span> Our paper **GRASP** on large-scale spatio-temporal forecasting has been accepted to **KDD 2027**.  
-- <span style="color:#FF8C00;">[May 2026]</span> Our paper **MiniTraffic** on fine-grained traffic prediction has been accepted to **ICML 2026**.  
-- <span style="color:#FF8C00;">[Jan 2026]</span> Our paper **ST-LEGO** on LLM-based spatio-temporal model design has been accepted to **WWW 2026**.  
-- <span style="color:#FF8C00;">[May 2025]</span> Our paper on **fine-grained traffic inference** has been accepted to **KDD 2025**.  
-- <span style="color:#FF8C00;">[Feb 2025]</span> Our work on the **lane-level traffic prediction benchmark and baselines** has been accepted to **TKDE**.  
-- <span style="color:#FF8C00;">[Jul 2024]</span> Our paper **McgVAE** on lane-level traffic prediction has been accepted to **CIKM 2024**.  
-- <span style="color:#FF8C00;">[Mar 2024]</span> Our paper **ST-ABC** on lane-level traffic prediction has been accepted to **ICDE 2024**.  
+- <span class="news-date">[Dec 2026]</span> Our paper **AutoBricks** on LLM-driven automated model building for spatio-temporal forecasting has been accepted to **ICLR 2027**.  
+- <span class="news-date">[Nov 2026]</span> Our paper **GRASP** on large-scale spatio-temporal forecasting has been accepted to **KDD 2027**.  
+- <span class="news-date">[May 2026]</span> Our paper **MiniTraffic** on fine-grained traffic prediction has been accepted to **ICML 2026**.  
+- <span class="news-date">[Jan 2026]</span> Our paper **ST-LEGO** on LLM-based spatio-temporal model design has been accepted to **WWW 2026**.  
+- <span class="news-date">[May 2025]</span> Our paper on **fine-grained traffic inference** has been accepted to **KDD 2025**.  
+- <span class="news-date">[Feb 2025]</span> Our work on the **lane-level traffic prediction benchmark and baselines** has been accepted to **TKDE**.  
+- <span class="news-date">[Jul 2024]</span> Our paper **McgVAE** on lane-level traffic prediction has been accepted to **CIKM 2024**.  
+- <span class="news-date">[Mar 2024]</span> Our paper **ST-ABC** on lane-level traffic prediction has been accepted to **ICDE 2024**.  
 
 </div>
 
-# 📑 Selected Publications {#selected-publications}
+# Selected Publications {#selected-publications}
 
 <div class="pub-list">
 
@@ -225,7 +225,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 
 </div>  
 
-# 🎤 Oral Presentations {#oral-presentations}
+# Oral Presentations {#oral-presentations}
 
 <div class="talk-strip">
   <a class="talk-card" href="/images/talks/WWW2026.jpg" target="_blank"><img src="/images/talks/WWW2026.jpg" alt="ST-LEGO presentation at WWW 2026" loading="lazy"><span class="talk-venue">WWW 2026 · Online (originally Dubai, UAE)</span><span class="talk-paper">ST-LEGO</span></a>
@@ -235,7 +235,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   <a class="talk-card" href="/images/talks/CIKM2023.jpg" target="_blank"><img src="/images/talks/CIKM2023.jpg" alt="ST-MoE presentation at CIKM 2023" loading="lazy"><span class="talk-venue">CIKM 2023 · Birmingham, UK</span><span class="talk-paper">ST-MoE</span></a>
 </div>
 
-# 📖 Academic Services {#academic-services}
+# Academic Services {#academic-services}
 
 <div class="service-panel">
   <div class="service-row">
@@ -252,7 +252,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   </div>
 </div>
 
-# 🏆 Honors & Awards {#honors-awards}
+# Honors & Awards {#honors-awards}
 - CAST Youth Talent Support Project for Doctoral Students (2025)
 - Fudan–Tencent Scholarship (2025)  
 - Fudan–Huawei Scholarship (2024)  

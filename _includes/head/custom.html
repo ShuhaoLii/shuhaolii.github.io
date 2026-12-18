@@ -5,9 +5,8 @@
 <!-- Support for Academicons -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
-<!-- favicon: SL monogram -->
+<!-- favicon: profile photo -->
 <link rel="apple-touch-icon" sizes="180x180" href="{{ base_path }}/images/apple-touch-icon-180x180.png"/>
-<link rel="icon" type="image/svg+xml" href="{{ base_path }}/images/favicon.svg"/>
 <link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-32x32.png" sizes="32x32"/>
 <link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-192x192.png" sizes="192x192"/>
 <link rel="manifest" href="{{ base_path }}/images/manifest.json"/>
@@ -16,6 +15,22 @@
 
 
   <style>
+  /* ===== 主题色：复旦蓝 #0E419C（取自复旦校徽） ===== */
+  :root {
+    --accent: #0E419C;
+    --accent-soft: #e8eef8;
+    --global-link-color-hover: #0E419C;
+    --global-masthead-link-color-hover: #0E419C;
+    --global-border-color: #0E419C;
+  }
+  html[data-theme="dark"] {
+    --accent: #8aaaea;
+    --accent-soft: rgba(120, 150, 230, 0.18);
+    --global-link-color-hover: #8aaaea;
+    --global-masthead-link-color-hover: #8aaaea;
+    --global-border-color: #3d5a99;
+  }
+
   html { scroll-behavior: smooth; }
   h1[id], h2[id], h3[id], h4[id] { scroll-margin-top: 80px; }
 
@@ -38,6 +53,22 @@
     margin-bottom: 0.45em;
     color: #1a1a1a;
   }
+  /* 标题下的主题色短线 */
+  .page__content h1::after,
+  .page__title::after {
+    content: "";
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin-top: 7px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  /* 正文链接：下划线带一点主题色，悬停变主题色 */
+  .page__content a { text-decoration-color: rgba(14, 65, 156, 0.35); }
+  .page__content a:hover { color: var(--accent); }
+  .news-date { color: var(--accent); font-weight: 600; }
 
   /* 二级子标题（## 如有） */
   .page__content h2 {
@@ -69,6 +100,7 @@
     background-color: #f5f5f5 !important;
     border-top: 1px solid #e5e5e5 !important;
   }
+  .page__footer-copyright { color: #777; }
 
   /* 页脚：左边版权，右边小访客地图（只在首页显示） */
   .site-footer-row {
@@ -111,8 +143,8 @@
     width: 40px;
     height: 40px;
     border-radius: 11px;
-    background: #e8edf8;
-    color: #1E3A8A;
+    background: var(--accent-soft);
+    color: var(--accent);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -144,7 +176,7 @@
     text-decoration: none !important;
     white-space: nowrap;
   }
-  .paper-chip:hover { background: #f0f0f0; border-color: #999; }
+  .paper-chip:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent) !important; }
 
   /* ===== Academic Services：按会议/期刊汇总 ===== */
   .service-panel {
@@ -184,7 +216,7 @@
     color: #666;
     white-space: nowrap;
   }
-  .service-chip b { color: #1E3A8A; margin-right: 3px; }
+  .service-chip b { color: var(--accent); margin-right: 3px; }
   @media (max-width: 768px) {
     .service-row { flex-direction: column; gap: 6px; }
     .service-label { flex: none; }
@@ -220,7 +252,7 @@
   .pub-year {
     font-size: 14px;
     font-weight: 700;
-    color: #333;
+    color: var(--accent);
     margin: 1.3em 0 0.5em;
     padding-bottom: 4px;
     border-bottom: 2px solid #e0e0e0;
@@ -265,7 +297,7 @@
     font-weight: 700;
     border-radius: 3px;
     color: #fff;
-    background: #3a7ade;
+    background: #0E419C;
     line-height: 1.3;
     text-align: center;
     letter-spacing: 0.02em;
@@ -292,7 +324,7 @@
     text-decoration: none;
   }
   .pub-title a:hover {
-    color: #2563eb;
+    color: var(--accent);
     text-decoration: underline;
   }
 
@@ -321,7 +353,7 @@
   }
   .ccf-a  { background: #fce8e8; color: #b91c1c; }
   .ccf-b  { background: #fff3e0; color: #c2610c; }
-  .sci-q1 { background: #e8f0fe; color: #1a56db; }
+  .sci-q1 { background: #e6f4ea; color: #137333; }
 
   .pub-links {
     margin-top: 5px;
@@ -339,9 +371,9 @@
     transition: all 0.15s;
   }
   .pub-btn:hover {
-    background: #f0f0f0;
-    border-color: #999;
-    color: #333 !important;
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent) !important;
   }
 
   /* ===== Oral Presentations：一行照片卡片，左右滑动查看 ===== */
@@ -398,7 +430,6 @@
   }
   html[data-theme="dark"] .page__content h3 { color: #cfcfcf; }
   html[data-theme="dark"] .pub-year {
-    color: #dddddd;
     border-bottom-color: rgba(255, 255, 255, 0.18);
   }
   html[data-theme="dark"] .pub-item { border-bottom-color: rgba(255, 255, 255, 0.08); }
@@ -411,18 +442,16 @@
     color: #dddddd !important;
   }
   html[data-theme="dark"] .pub-btn:hover {
-    background: rgba(255, 255, 255, 0.14);
-    border-color: rgba(255, 255, 255, 0.45);
-    color: #ffffff !important;
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent) !important;
   }
   html[data-theme="dark"] .research-card { border-bottom-color: rgba(255, 255, 255, 0.1); }
   html[data-theme="dark"] .research-card-title { color: var(--global-text-color); }
-  html[data-theme="dark"] .research-card-title .ri-icon { background: rgba(120, 150, 230, 0.18); color: #a9bff5; }
   html[data-theme="dark"] .service-panel { border-color: rgba(255, 255, 255, 0.15); }
   html[data-theme="dark"] .service-row { border-bottom-color: rgba(255, 255, 255, 0.08); }
   html[data-theme="dark"] .service-label { color: var(--global-text-color); }
   html[data-theme="dark"] .service-chip { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.22); color: #b8b8b8; }
-  html[data-theme="dark"] .service-chip b { color: #9db4f0; }
   html[data-theme="dark"] .research-card-desc { color: #c4c4c4; }
   html[data-theme="dark"] .paper-chip {
     background: rgba(255, 255, 255, 0.06);
@@ -430,12 +459,14 @@
     color: #dddddd !important;
   }
   html[data-theme="dark"] .paper-chip:hover {
-    background: rgba(255, 255, 255, 0.14);
-    border-color: rgba(255, 255, 255, 0.45);
+    background: var(--accent-soft);
+    border-color: var(--accent);
   }
   html[data-theme="dark"] .talk-card { border-color: rgba(255, 255, 255, 0.15); }
   html[data-theme="dark"] .talk-venue { color: #dddddd; }
   html[data-theme="dark"] .talk-paper { color: #a8a8a8; }
+  html[data-theme="dark"] .page__content a { text-decoration-color: rgba(138, 170, 234, 0.45); }
+  html[data-theme="dark"] .page__footer-copyright { color: #9a9a9a; }
   html[data-theme="dark"] .page__footer {
     background-color: var(--global-footer-bg-color) !important;
     border-top-color: rgba(255, 255, 255, 0.1) !important;
