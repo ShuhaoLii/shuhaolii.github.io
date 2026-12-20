@@ -165,7 +165,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   <div class="pub-body">
     <div class="pub-title">Unifying Lane-Level Traffic Prediction From a Graph Structural Perspective: Benchmark and Baseline</div>
     <div class="pub-authors"><strong>Shuhao Li</strong>, Yue Cui, Jingyi Xu, Libin Li, Lingkai Meng, Weidong Yang, Fan Zhang, Xiaofang Zhou</div>
-    <div class="pub-venue-line"><em>IEEE Transactions on Knowledge and Data Engineering (TKDE), 37(9): 5699–5718, 2025</em><span class="ccf-badge cas-1">SCI Q1</span></div>
+    <div class="pub-venue-line"><em>IEEE Transactions on Knowledge and Data Engineering (TKDE), 37(9): 5699–5718, 2025</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge cas-1">SCI Q1</span></div>
     <div class="pub-links">
       <a href="https://ieeexplore.ieee.org/abstract/document/11039090/" class="pub-btn" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>
       <a href="https://github.com/ShuhaoLii/LaneLevel-Traffic-Benchmark" class="pub-btn" target="_blank"><i class="fab fa-github"></i> Code</a>
