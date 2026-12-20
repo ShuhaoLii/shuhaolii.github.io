@@ -45,6 +45,15 @@ Full list of my publications, newest first. They are also listed on [Google Scho
 <p class="pub-year">2026</p>
 
 <div class="pubf-item" data-first="1">
+  <span class="pubf-tag journal">IOTJ</span>
+  <div class="pubf-body">
+    <div class="pubf-title">Between Roads and Lanes: Road-Guided Lane-Level Traffic Prediction with Imperfect Data</div>
+    <div class="pubf-authors"><strong>Shuhao Li</strong>, Weidong Yang, Yue Cui, Zizhuo Xu, Fan Zhang, Xiaofang Zhou</div>
+    <div class="pubf-meta"><em>IEEE Internet of Things Journal (IOTJ), 2026</em><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://github.com/ShuhaoLii/M-ScgAE" target="_blank">Code</a></span></div>
+  </div>
+</div>
+
+<div class="pubf-item" data-first="1">
   <span class="pubf-tag">ICML</span>
   <div class="pubf-body">
     <div class="pubf-title">Being More Lightweight and Practical: Mini-sized Contrastive Learning Pre-trained Models for Fine-grained Traffic Task</div>
@@ -76,7 +85,7 @@ Full list of my publications, newest first. They are also listed on [Google Scho
   <div class="pubf-body">
     <div class="pubf-title">LogReasoner: Empowering LLMs with Expert-Like Coarse-to-Fine Reasoning for Automated Log Analysis</div>
     <div class="pubf-authors">Lipeng Ma, Yixuan Li, Weidong Yang, Mingjie Zhou, Xinyi Liu, Ben Fei, <strong>Shuhao Li</strong>, Xiaoyan Sun, Sihang Jiang, Yanghua Xiao</div>
-    <div class="pubf-meta"><em>ACM Transactions on Software Engineering and Methodology (TOSEM), 2026</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://doi.org/10.1145/3801747" target="_blank">PDF</a></span></div>
+    <div class="pubf-meta"><em>ACM Transactions on Software Engineering and Methodology (TOSEM), 2026</em><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://doi.org/10.1145/3801747" target="_blank">PDF</a></span></div>
   </div>
 </div>
 
@@ -85,7 +94,7 @@ Full list of my publications, newest first. They are also listed on [Google Scho
   <div class="pubf-body">
     <div class="pubf-title">PseudoBridge: Pseudo Code as the Bridge for Better Semantic and Logic Alignment in Code Retrieval</div>
     <div class="pubf-authors">Yixuan Li, Xinyi Liu, Weidong Yang, Ben Fei, <strong>Shuhao Li</strong>, Mingjie Zhou, Lipeng Ma</div>
-    <div class="pubf-meta"><em>ACM Transactions on Software Engineering and Methodology (TOSEM), 2026</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://doi.org/10.1145/3821535" target="_blank">PDF</a></span></div>
+    <div class="pubf-meta"><em>ACM Transactions on Software Engineering and Methodology (TOSEM), 2026</em><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://doi.org/10.1145/3821535" target="_blank">PDF</a></span></div>
   </div>
 </div>
 
@@ -94,7 +103,7 @@ Full list of my publications, newest first. They are also listed on [Google Scho
   <div class="pubf-body">
     <div class="pubf-title">AdaptiveLog: An Adaptive Log Analysis Framework with the Collaboration of Large and Small Language Model</div>
     <div class="pubf-authors">Lipeng Ma, Weidong Yang, Yixuan Li, Ben Fei, Mingjie Zhou, <strong>Shuhao Li</strong>, Sihang Jiang, Bo Xu, Yanghua Xiao</div>
-    <div class="pubf-meta"><em>ACM Transactions on Software Engineering and Methodology (TOSEM), 2026</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://doi.org/10.1145/3749840" target="_blank">PDF</a></span></div>
+    <div class="pubf-meta"><em>ACM Transactions on Software Engineering and Methodology (TOSEM), 2026</em><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://doi.org/10.1145/3749840" target="_blank">PDF</a></span></div>
   </div>
 </div>
 
@@ -123,7 +132,7 @@ Full list of my publications, newest first. They are also listed on [Google Scho
   <div class="pubf-body">
     <div class="pubf-title">Unifying Lane-Level Traffic Prediction From a Graph Structural Perspective: Benchmark and Baseline</div>
     <div class="pubf-authors"><strong>Shuhao Li</strong>, Yue Cui, Jingyi Xu, Libin Li, Lingkai Meng, Weidong Yang, Fan Zhang, Xiaofang Zhou</div>
-    <div class="pubf-meta"><em>IEEE Transactions on Knowledge and Data Engineering (TKDE), 37(9): 5699–5718, 2025</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://ieeexplore.ieee.org/abstract/document/11039090/" target="_blank">PDF</a><a href="https://github.com/ShuhaoLii/LaneLevel-Traffic-Benchmark" target="_blank">Code</a><a href="https://mp.weixin.qq.com/s/5j2wy0n0YbDL2nUaQubm0A" target="_blank">Blog</a></span></div>
+    <div class="pubf-meta"><em>IEEE Transactions on Knowledge and Data Engineering (TKDE), 37(9): 5699–5718, 2025</em><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://ieeexplore.ieee.org/abstract/document/11039090/" target="_blank">PDF</a><a href="https://github.com/ShuhaoLii/LaneLevel-Traffic-Benchmark" target="_blank">Code</a><a href="https://mp.weixin.qq.com/s/5j2wy0n0YbDL2nUaQubm0A" target="_blank">Blog</a></span></div>
   </div>
 </div>
 
@@ -132,7 +141,7 @@ Full list of my publications, newest first. They are also listed on [Google Scho
   <div class="pubf-body">
     <div class="pubf-title">LUK: Empowering Log Understanding With Expert Knowledge From Large Language Models</div>
     <div class="pubf-authors">Lipeng Ma, Weidong Yang, Sihang Jiang, Ben Fei, Mingjie Zhou, <strong>Shuhao Li</strong>, Mingyu Zhao, Bo Xu, Yanghua Xiao</div>
-    <div class="pubf-meta"><em>IEEE Transactions on Software Engineering (TSE), 2025</em><span class="ccf-badge ccf-a">CCF A</span><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://doi.org/10.1109/TSE.2025.3594046" target="_blank">PDF</a></span></div>
+    <div class="pubf-meta"><em>IEEE Transactions on Software Engineering (TSE), 2025</em><span class="ccf-badge cas-1">中科院1区</span><span class="pubf-links"><a href="https://doi.org/10.1109/TSE.2025.3594046" target="_blank">PDF</a></span></div>
   </div>
 </div>
 
