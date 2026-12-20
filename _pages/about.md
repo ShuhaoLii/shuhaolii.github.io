@@ -60,6 +60,8 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 
 # Selected Publications {#selected-publications}
 
+<p class="pub-viewall">For all publications, please see <a href="/publications/">here</a>.</p>
+
 <div class="pub-list">
 
 <p class="pub-year">2027</p>
@@ -240,8 +242,6 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 </div>
 
 </div>  
-
-<div class="pub-viewall"><a href="/publications/">View all publications →</a></div>
 
 # Oral Presentations {#oral-presentations}
 
