@@ -29,7 +29,7 @@ My research focuses on **spatio-temporal data intelligence**, with an emphasis o
   <div class="research-card">
     <div class="research-card-title"><span class="ri-icon ri-traffic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19h8a3.5 3.5 0 0 0 0-7h-9a3.5 3.5 0 0 1 0-7h8"/></svg></span> Intelligent transportation and urban computing</div>
     <div class="research-card-desc">Developing fine-grained forecasting and inference methods for regional, road-level, and lane-level traffic systems.</div>
-    <div class="research-card-papers"><a class="paper-chip" href="#pub-mscgae">McgAE/ScgAE · IOTJ'26</a><a class="paper-chip" href="#pub-roaddiff">RoadDiff · KDD'25</a><a class="paper-chip" href="#pub-benchmark">Lane-level Benchmark · TKDE'25</a><a class="paper-chip" href="#pub-mcgvae">McgVAE · CIKM'24</a><a class="paper-chip" href="#pub-st-abc">ST-ABC · ICDE'24</a></div>
+    <div class="research-card-papers"><a class="paper-chip" href="#pub-mscgae">ScgAE · IOTJ'26</a><a class="paper-chip" href="#pub-roaddiff">RoadDiff · KDD'25</a><a class="paper-chip" href="#pub-benchmark">Lane-level Benchmark · TKDE'25</a><a class="paper-chip" href="#pub-mcgvae">McgVAE · CIKM'24</a><a class="paper-chip" href="#pub-st-abc">ST-ABC · ICDE'24</a></div>
   </div>
   <div class="research-card">
     <div class="research-card-title"><span class="ri-icon ri-pretrain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l8.5 4.5L12 12.5 3.5 8z"/><path d="M3.5 12l8.5 4.5 8.5-4.5"/><path d="M3.5 16l8.5 4.5 8.5-4.5"/></svg></span> Pre-trained models for spatio-temporal data</div>
@@ -46,7 +46,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
 
 <div class="news-box" markdown="1">
 
-- <span class="news-date">[Dec 2026]</span> Our paper on **road-guided lane-level traffic prediction with imperfect data** has been accepted to **IEEE Internet of Things Journal (IOTJ)**.  
+- <span class="news-date">[Dec 2026]</span> Our paper on **road-guided lane-level traffic prediction** has been accepted to **IEEE Internet of Things Journal (IOTJ)**.  
 - <span class="news-date">[Dec 2026]</span> Our paper **AutoBricks** on LLM-driven automated model building for spatio-temporal forecasting has been accepted to **ICLR 2027**.  
 - <span class="news-date">[Nov 2026]</span> Our paper **GRASP** on large-scale spatio-temporal forecasting has been accepted to **KDD 2027**.  
 - <span class="news-date">[May 2026]</span> Our paper **MiniTraffic** on fine-grained traffic prediction has been accepted to **ICML 2026**.  
@@ -100,7 +100,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   <div class="pub-body">
     <div class="pub-title">Between Roads and Lanes: Road-Guided Lane-Level Traffic Prediction with Imperfect Data</div>
     <div class="pub-authors"><strong>Shuhao Li</strong>, Weidong Yang, Yue Cui, Zizhuo Xu, Fan Zhang, Xiaofang Zhou</div>
-    <div class="pub-venue-line"><em>IEEE Internet of Things Journal (IOTJ), 2026</em><span class="ccf-badge cas-1">中科院1区</span></div>
+    <div class="pub-venue-line"><em>IEEE Internet of Things Journal (IOTJ), 2026</em><span class="ccf-badge cas-1">SCI Q1</span></div>
     <div class="pub-links">
       <a href="https://github.com/ShuhaoLii/M-ScgAE" class="pub-btn" target="_blank"><i class="fab fa-github"></i> Code</a>
     </div>
@@ -165,7 +165,7 @@ For more information, please visit my academic profiles: [Google Scholar](https:
   <div class="pub-body">
     <div class="pub-title">Unifying Lane-Level Traffic Prediction From a Graph Structural Perspective: Benchmark and Baseline</div>
     <div class="pub-authors"><strong>Shuhao Li</strong>, Yue Cui, Jingyi Xu, Libin Li, Lingkai Meng, Weidong Yang, Fan Zhang, Xiaofang Zhou</div>
-    <div class="pub-venue-line"><em>IEEE Transactions on Knowledge and Data Engineering (TKDE), 37(9): 5699–5718, 2025</em><span class="ccf-badge cas-1">中科院1区</span></div>
+    <div class="pub-venue-line"><em>IEEE Transactions on Knowledge and Data Engineering (TKDE), 37(9): 5699–5718, 2025</em><span class="ccf-badge cas-1">SCI Q1</span></div>
     <div class="pub-links">
       <a href="https://ieeexplore.ieee.org/abstract/document/11039090/" class="pub-btn" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>
       <a href="https://github.com/ShuhaoLii/LaneLevel-Traffic-Benchmark" class="pub-btn" target="_blank"><i class="fab fa-github"></i> Code</a>
